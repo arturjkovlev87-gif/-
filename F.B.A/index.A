@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>F.B.A</title>
+  <style>
+    body {
+      background-color: black;     
+      color: white;       
+      text-align: center; 
+    }
+    h2 {
+      font-size: 60px;       
+      color: pink;       
+    }
+
+    .italic-text {
+      font-style: italic;
+    }
+    h1 {
+      font-size: 60px;       
+      color: white;       
+    }
+
+    .italic-text {
+      font-style: italic;
+    }
+
+    .download-link {
+      display: block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: blue;
+      font-size: 20px;
+    }
+
+    .download-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 class="italic-text">furry beautiful arts</h2>
+  <img src="IMG_8767.JPG" alt="Image 1"> 
+<h1 class="italic-text">art by POIUU</h1>
+  <a href="IMG_8767.JPG" download class="download-link">Download</a>
+
+  
+  <img src="IMG_8768.JPG" alt="Image 2"> 
+ <h1 class="italic-text">art by nn</h1>
+  <a href="IMG_8768.JPG" download class="download-link">Download</a>
+  <img src="IMG_1.JPG" alt="Image 3"> 
+ <h1 class="italic-text">art by Citrysofka</h1>
+  <a href="IMG_1.JPG" download class="download-link">Download</a>
+ 
+  <img src="IMG_2.JPG" alt="Image 3">  
+ <h1 class="italic-text">art by nn</h1>
+  <a href="IMG_2.JPG" download class="download-link">Download</a>
+  
+  <img src="IMG_3.JPG" alt="Image 4"> 
+ <h1 class="italic-text">art by Lucawiouh</h1>
+  <a href="IMG_3.JPG" download class="download-link">Download</a>
+  <img src="IMG_4.JPG" alt="Image 5"> 
+ <h1 class="italic-text">art by nn</h1>
+  <h3><a href="IMG_4.JPG" download class="download-link">Download</a></h3>
+
+</body>
+</html>
+
